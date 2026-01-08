@@ -1,0 +1,48 @@
+[
+    {
+        "nombre":"kitkat",
+        "precio":1.5,
+        "posicón":"1A",
+        "stock":20
+    },{
+        "nombre":"kimder bueno",
+        "precio":1.2,
+        "posicón":"2A",
+        "stock":20
+    },{
+        "nombre":"milka",
+        "precio":1.5,
+        "posicón":"3A",
+        "stock":20
+    },{
+        "nombre":"lays campesinas",
+        "precio":1,
+        "posicón":"1B",
+        "stock":20
+    },{
+        "nombre":"rufles",
+        "precio":1,
+        "posicón":"2B",
+        "stock":20
+    },{
+        "nombre":"doritos",
+        "precio":1,
+        "posicón":"3B",
+        "stock":20
+    },{
+        "nombre":"acuarius limón",
+        "precio":1.2,
+        "posicón":"1C",
+        "stock":20
+    },{
+        "nombre":"cocacola",
+        "precio":1.5,
+        "posicón":"2C",
+        "stock":20
+    },{
+        "nombre":"fanta naranja",
+        "precio":1.5,
+        "posicón":"3C",
+        "stock":20
+    }
+]

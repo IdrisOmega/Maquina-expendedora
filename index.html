@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          img-src 'self' https: data:;
+          script-src 'self';
+          style-src 'self' 'unsafe-inline';
+        ">
+
+  <title>Máquina expendedora</title>
+
+  <style>
+    body { font-family: Arial; margin: 10px; }
+    img { width: 250px; height: 180px; object-fit: cover; border: 1px solid #000; }
+    .fila { margin: 8px 0; }
+    button { margin: 2px; }
+    #admin { border-top: 2px solid #000; margin-top: 12px; padding-top: 12px; }
+    input { width: 120px; }
+    pre { background: #eee; padding: 8px; }
+  </style>
+</head>
+
+<body>
+  <h2>Máquina expendedora</h2>
+
+  <div class="fila">
+    <label>Producto (código): </label>
+    <select id="selectProducto"></select>
+    <button id="btnVerPrecio">Ver precio</button>
+  </div>
+
+  <div class="fila">
+    <img id="imgProducto" src="" alt="imagen producto">
+  </div>
+
+  <div class="fila">
+    <div id="infoProducto">---</div>
+  </div>
+
+  <div class="fila">
+    <b>Dinero insertado:</b> <span id="dineroTotal">0.00</span> €
+  </div>
+
+  <div class="fila">
+    <b>Meter dinero:</b><br/>
+    <button class="moneda" data-denom="5">0.05</button>
+    <button class="moneda" data-denom="10">0.10</button>
+    <button class="moneda" data-denom="20">0.20</button>
+    <button class="moneda" data-denom="50">0.50</button>
+    <button class="moneda" data-denom="100">1</button>
+    <button class="moneda" data-denom="200">2</button>
+    <button class="moneda" data-denom="500">5</button>
+    <button class="moneda" data-denom="1000">10</button>
+    <button class="moneda" data-denom="2000">20</button>
+  </div>
+
+  <div class="fila">
+    <button id="btnComprar">Comprar</button>
+    <button id="btnCancelar">Cancelar (devolver dinero)</button>
+  </div>
+
+  <div class="fila">
+    <pre id="pantalla">Listo.</pre>
+  </div>
+
+  <div id="admin">
+    <h3>Admin (abrir máquina)</h3>
+    <div class="fila">
+      <input id="claveAdmin" placeholder="clave (1234)" />
+      <button id="btnEntrarAdmin">Entrar</button>
+    </div>
+
+    <div id="panelAdmin" style="display:none;">
+      <div class="fila">
+        <b>Reponer producto</b><br/>
+        <input id="repCodigo" placeholder="código ej: 1A" />
+        <input id="repCantidad" placeholder="cantidad" />
+        <button id="btnReponer">Reponer</button>
+      </div>
+
+      <div class="fila">
+        <b>Cambiar precio (en €)</b><br/>
+        <input id="precioCodigo" placeholder="código ej: 1A" />
+        <input id="precioEuros" placeholder="precio ej: 1.50" />
+        <button id="btnPrecio">Cambiar</button>
+      </div>
+
+      <div class="fila">
+        <b>Meter cambio</b><br/>
+        <input id="cambioDenom" placeholder="denom cent ej: 50" />
+        <input id="cambioCant" placeholder="cantidad" />
+        <button id="btnMeterCambio">Meter</button>
+      </div>
+
+      <div class="fila">
+        <b>Sacar todo el dinero</b><br/>
+        <button id="btnSacarDinero">Sacar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="render.js"></script>
+</body>
+</html>
